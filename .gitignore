@@ -1,0 +1,50 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Next.js
+.next
+out
+
+# Build outputs
+dist
+build
+
+# Environment — NEVER commit these
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Turborepo
+.turbo
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# Testing
+coverage
+.nyc_output
+
+# Supabase local dev
+supabase/.temp/
+supabase/.branches/
+
+# Vercel
+.vercel
+apps/web/tsconfig.tsbuildinfo
